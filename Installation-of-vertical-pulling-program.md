@@ -1,8 +1,8 @@
 In addition to downloading the Centering repo, you will need to download the following repos as well.  Please include all of them in the same root directory.
 
-[Force-Ramp](https://github.com/robwalder/Force-Ramp)
-[Cypher-Utilities](https://github.com/robwalder/Cypher-Utilities)
-[Force-Clamp](https://github.com/robwalder/Force-Clamp)
-[General-Igor-Utilities](https://github.com/robwalder/General-Igor-Utilities)
+* [Force-Ramp](https://github.com/robwalder/Force-Ramp)
+* [Cypher-Utilities](https://github.com/robwalder/Cypher-Utilities)
+* [Force-Clamp](https://github.com/robwalder/Force-Clamp)
+* [General-Igor-Utilities](https://github.com/robwalder/General-Igor-Utilities)
 
 Once all of the repos are downloaded into the same root directory, you can follow the operations guide to load and operate the centered force pulls software package.
