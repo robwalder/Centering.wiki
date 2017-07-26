@@ -1,4 +1,5 @@
-In addition to downloading the Centering repo, you will need to download the following repos as well.  Please include all of them in the same root directory.
+In addition to downloading the Centering repo, you will need to download the following repos as well.  Please include all of them in the same root directory. See the picture below..
+![Centering Repos](https://github.com/robwalder/Centering/blob/master/CenteringDocumentation/CypherRepos.jpg)
 
 * [Force-Ramp](https://github.com/robwalder/Force-Ramp)
 * [Cypher-Utilities](https://github.com/robwalder/Cypher-Utilities)
